@@ -1,0 +1,22 @@
+{
+  "sp.pop.totl": {
+    "iqr_years": [],
+    "zscore_years": []
+  },
+  "economic_indicator": {
+    "iqr_years": [],
+    "zscore_years": []
+  },
+  "se.adt.litr.zs": {
+    "iqr_years": [],
+    "zscore_years": []
+  },
+  "pop_growth_rate": {
+    "iqr_years": [],
+    "zscore_years": []
+  },
+  "development_index": {
+    "iqr_years": [],
+    "zscore_years": []
+  }
+}

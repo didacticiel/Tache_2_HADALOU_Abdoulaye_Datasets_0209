@@ -1,0 +1,41 @@
+{
+  "sp.pop.totl": {
+    "iqr_years": [],
+    "zscore_years": []
+  },
+  "economic_indicator": {
+    "iqr_years": [],
+    "zscore_years": []
+  },
+  "se.adt.litr.zs": {
+    "iqr_years": [],
+    "zscore_years": []
+  },
+  "pop_growth_rate": {
+    "iqr_years": [],
+    "zscore_years": []
+  },
+  "development_index": {
+    "iqr_years": [],
+    "zscore_years": []
+  },
+  "deflateur_du_pib": {
+    "anomaly_years": [
+      2022
+    ],
+    "threshold_used": 104.04539125579589,
+    "mean": 101.4999,
+    "std": 1.2727456278979439,
+    "hypothesis": "Hausse du d\u00e9flecteur du PIB due \u00e0 la crise inflationniste mondiale post-pand\u00e9mie (guerre en Ukraine, chocs \u00e9nerg\u00e9tiques)",
+    "treatment": "Conservation des valeurs r\u00e9elles (pas d'imputation) \u2014 signal \u00e9conomique valide"
+  },
+  "births_expected": {
+    "iqr_departments": []
+  },
+  "density_hbts_km2": {
+    "iqr_departments": [
+      "Littoral",
+      "Ou\u00e9m\u00e9"
+    ]
+  }
+}

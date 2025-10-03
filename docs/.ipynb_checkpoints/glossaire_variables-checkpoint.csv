@@ -1,0 +1,32 @@
+variable,description,unité,source,url,période,géographie
+population,Population totale du Bénin,Nombre,World Bank,https://data.worldbank.org/indicator/SP.POP.TOTL,2015-2024,Bénin (national)
+gdp_per_capita,PIB par habitant (USD courants),USD,World Bank,https://data.worldbank.org/indicator/NY.GDP.PCAP.CD,2015-2024,Bénin (national)
+literacy_rate,Taux d’alphabétisation des adultes (15+ ans),Pourcentage,World Bank,https://data.worldbank.org/indicator/SE.ADT.LITR.ZS,2015-2024,Bénin (national)
+fertility_rate,Taux de fécondité (naissances par femme),Naissances/femme,UN Population Division (WPP 2024),https://population.un.org/wpp/,2015-2024,Bénin (national)
+life_expectancy,Espérance de vie à la naissance,Années,UN Population Division (WPP 2024),https://population.un.org/wpp/,2015-2024,Bénin (national)
+urban_population_pct,Population urbaine (% de la population totale),Pourcentage,UN Population Division (WPP 2024),https://population.un.org/wpp/,2015-2024,Bénin (national)
+female_literacy_rate,Taux d’alphabétisation des femmes (15+ ans),Pourcentage,World Bank Gender Data,https://genderdata.worldbank.org/,2015-2024,Bénin (national)
+male_literacy_rate,Taux d’alphabétisation des hommes (15+ ans),Pourcentage,World Bank Gender Data,https://genderdata.worldbank.org/,2015-2024,Bénin (national)
+female_labor_force,Participation des femmes au marché du travail,Pourcentage,World Bank Gender Data,https://genderdata.worldbank.org/,2015-2024,Bénin (national)
+maternal_mortality_ratio,Mortalité maternelle,Décès par 100 000 naissances vivantes,World Bank Gender Data,https://genderdata.worldbank.org/,2015-2024,Bénin (national)
+population_2021,Population totale par département en 2021,Nombre,Ministère de la Santé Bénin (Annuaire 2021),https://sante.gouv.bj/,2021,Départements
+density_hbts_km2,Densité de population,Habitants/km²,Ministère de la Santé Bénin (Annuaire 2021),https://sante.gouv.bj/,2021,Départements
+births_expected,Naissances attendues en 2021,Nombre,Ministère de la Santé Bénin (Annuaire 2021),https://sante.gouv.bj/,2021,Départements
+pregnancies_expected,Grossesses attendues en 2021,Nombre,Ministère de la Santé Bénin (Annuaire 2021),https://sante.gouv.bj/,2021,Départements
+women_12_35_months,Femmes âgées de 12 à 35 mois,Nombre,Ministère de la Santé Bénin (Annuaire 2021),https://sante.gouv.bj/,2021,Départements
+pop_0_11mois,Population âgée de 0 à 11 mois,Nombre,Ministère de la Santé Bénin (Annuaire 2021),https://sante.gouv.bj/,2021,Départements
+pop_1_4ans,Population âgée de 1 à 4 ans,Nombre,Ministère de la Santé Bénin (Annuaire 2021),https://sante.gouv.bj/,2021,Départements
+pop_5_9ans,Population âgée de 5 à 9 ans,Nombre,Ministère de la Santé Bénin (Annuaire 2021),https://sante.gouv.bj/,2021,Départements
+pop_10_14ans,Population âgée de 10 à 14 ans,Nombre,Ministère de la Santé Bénin (Annuaire 2021),https://sante.gouv.bj/,2021,Départements
+pop_15_19ans,Population âgée de 15 à 19 ans,Nombre,Ministère de la Santé Bénin (Annuaire 2021),https://sante.gouv.bj/,2021,Départements
+pop_20_24ans,Population âgée de 20 à 24 ans,Nombre,Ministère de la Santé Bénin (Annuaire 2021),https://sante.gouv.bj/,2021,Départements
+pop_25_plus,Population âgée de 25 ans et plus,Nombre,Ministère de la Santé Bénin (Annuaire 2021),https://sante.gouv.bj/,2021,Départements
+infant_mortality_rate,Mortalité infantile,Décès par 1000 naissances vivantes,Ministère de la Santé Bénin (Annuaire 2021),https://sante.gouv.bj/,1996-2018,Bénin (national)
+nombre_de_poles_de_loisirs_recenses,Nombre de pôles de loisirs recensés,Unités,Ministère des Sports du Bénin,https://benin.opendataforafrica.org/ilwpvig/sports-et-loisirs-statistiques-des-indicateurs-des-sports-et-des-loisirs,2015-2017,Départements
+nombre_de_stades_communaux_departementaux_ou_internationaux,"Nombre de stades communaux, départementaux ou internationaux",Unités,Ministère des Sports du Bénin,https://benin.opendataforafrica.org/ilwpvig/sports-et-loisirs-statistiques-des-indicateurs-des-sports-et-des-loisirs,2015-2017,Départements
+nombre_de_communes_n_abritant_ni_stade_communal_departemental_ou_international,Nombre de communes sans stade,Unités,Ministère des Sports du Bénin,https://benin.opendataforafrica.org/ilwpvig/sports-et-loisirs-statistiques-des-indicateurs-des-sports-et-des-loisirs,2015-2017,Départements
+taux_de_croissance_du_pib_reel,Taux de croissance du PIB réel,Pourcentage,BCEAO (EDEN - Comptes Nationaux),https://www.bceao.int/fr/statistiques,2015-2024,Bénin (national)
+produit_interieur_brut_pib_nominal,PIB nominal,F. CFA (Milliards),BCEAO (EDEN - Comptes Nationaux),https://www.bceao.int/fr/statistiques,2015-2024,Bénin (national)
+pib_a_prix_constant,PIB à prix constant,F. CFA (Milliards),BCEAO (EDEN - Comptes Nationaux),https://www.bceao.int/fr/statistiques,2015-2024,Bénin (national)
+taux_d_investissement,Taux d’investissement,Pourcentage,BCEAO (EDEN - Comptes Nationaux),https://www.bceao.int/fr/statistiques,2015-2024,Bénin (national)
+taux_d_epargne_interieure,Taux d’épargne intérieure,Pourcentage,BCEAO (EDEN - Comptes Nationaux),https://www.bceao.int/fr/statistiques,2015-2024,Bénin (national)

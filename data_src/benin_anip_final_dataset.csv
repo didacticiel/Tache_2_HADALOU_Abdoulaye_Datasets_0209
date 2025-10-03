@@ -1,0 +1,865 @@
+code,indicator,year,value,source,country,countryiso3code,date,unit,obs_status,decimal,fertility_rate,life_expectancy,total_population,department
+BBBSR1003A0BP,valeur ajoutee du secteur des extractions ,2015,26.09,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1004A0BP,valeur ajoutee des industries ,2015,675.68,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1005A0BP,"Valeur ajoutee des gaz, eau, electricite",2015,89.44,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1006A0BP,Valeur ajoutee des bÃ¢timents et travaux publics aux PIB,2015,311.97,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1008A0BP,valeur ajoutee du commerce ,2015,867.8,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1009A0BP,"Valeur ajoutee des transports, entrepots et communications",2015,714.2,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1010A0BP,valeur ajoutee des autres services marchands ,2015,862.7,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1011A0BP,Droits et taxes a l'importation,2015,537.41,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1011A0BQ,Droits et taxes à l'importation à prix constant,2015,546.78,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1012A0BP,PIB marchand ,2015,5862.21,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1012A0BQ,PIB marchand a prix constant ,2015,4997.89,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1013A0BP,PIB non marchand ,2015,870.6,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1013A0BQ,PIB non marchand a prix constant ,2015,706.06,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1014A0BP,Produit interieur brut aux coÃ»ts des facteurs calcule,2015,6107.12,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1014A0BQ,Produit interieur brut aux coÃ»ts des facteurs a prix constant,2015,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1015A0BP,PRODUIT INTERIEUR BRUT (PIB) NOMINAL,2015,6732.81,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1015A0BQ,PIB a prix constant ,2015,5711.31,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1016A0BP,Consommation finale,2015,5820.08,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1016A0BQ,Consommation finale a prix constant ,2015,5130.52,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1017A0BP,Consommation publique ,2015,768.31,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1017A0BQ,Consommation publique a prix constant ,2015,643.49,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1018A0BP,Consommation privee ,2015,5051.77,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1018A0BQ,Consommation privee a prix constant ,2015,4487.03,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1019A0BP,Formation brute de capital fixe (FBCF) ,2015,1379.94,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1019A0BQ,Formation brute de capital fixe a prix constant ,2015,1463.59,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1020A0BP,Formation brute de capital fixe privee ,2015,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1021A0BP,Formation brute de capital fixe publique ,2015,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1022A0BP,Variation de stocks ,2015,15.89,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1022A0BQ,Variation de stocks a prix constant ,2015,25.39,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1023A0BP,Exportation des biens et services non facteurs ,2015,1205.0,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1023A0BQ,Exportation des biens et services non facteurs a prix constant ,2015,999.22,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1024A0BP,Importation des biens et services non facteurs ,2015,1688.1,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1024A0BQ,Importation des biens et services non facteurs a prix constant ,2015,1907.41,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1025A0BP,Deflateur du PIB,2015,100.85,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1026A0BP,Produit national brut,2015,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1036A0BP,Epargne interieure ,2015,912.73,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1037A0BP,Investissement,2015,1395.83,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1038A0BP,valeur ajoutee du secteur primaire,2015,1776.93,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1038A0BQ,valeur ajoutee du secteur primaire a prix constant ,2015,1530.86,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1039A0BP,valeur ajoutee du secteur secondaire ,2015,1103.18,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1039A0BQ,valeur ajoutee du secteur secondaire a prix constant ,2015,1054.86,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1040A0BP,valeur ajoutee du secteur tertiaire ,2015,3852.71,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1040A0BQ,valeur ajoutee a prix constant du secteur tertiaire ,2015,3041.28,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1041A0BP,Taux de croissance du PIB réel,2015,1.78,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1042A0BP,Taux d'investissement,2015,20.73,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1043A0BP,Taux d'epargne interieure,2015,13.56,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1044A0BP,              Poids (%) : Secteur primaire,2015,26.4,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1045A0BP,                                 Secteur secondaire,2015,16.4,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1046A0BP,                                 Secteur tertiaire,2015,57.2,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1047A0BP,              Contribution a la croissance : Primaire,2015,0.0,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1048A0BP,              Contribution a la croissance : Secondaire,2015,2.0,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1049A0BP,              Contribution a la croissance : Tertiaire,2015,0.3,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1050A0BP,Taux d'epargne interieure publique,2015,0.4,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1051A0BP,Taux d'investissement public,2015,5.6,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1003A0BP,valeur ajoutee du secteur des extractions ,2016,26.556,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1004A0BP,valeur ajoutee des industries ,2016,695.708,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1005A0BP,"Valeur ajoutee des gaz, eau, electricite",2016,53.323,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1006A0BP,Valeur ajoutee des bÃ¢timents et travaux publics aux PIB,2016,324.379,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1008A0BP,valeur ajoutee du commerce ,2016,926.919,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1009A0BP,"Valeur ajoutee des transports, entrepots et communications",2016,759.396,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1010A0BP,valeur ajoutee des autres services marchands ,2016,908.112,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1011A0BP,Droits et taxes a l'importation,2016,584.313,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1011A0BQ,Droits et taxes à l'importation à prix constant,2016,540.99,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1012A0BP,PIB marchand ,2016,6222.912,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1012A0BQ,PIB marchand a prix constant ,2016,5258.93,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1013A0BP,PIB non marchand ,2016,782.318,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1013A0BQ,PIB non marchand a prix constant ,2016,640.11,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1014A0BP,Produit interieur brut aux coÃ»ts des facteurs calcule,2016,6527.799,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1014A0BQ,Produit interieur brut aux coÃ»ts des facteurs a prix constant,2016,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1015A0BP,PRODUIT INTERIEUR BRUT (PIB) NOMINAL,2016,7005.23,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1015A0BQ,PIB a prix constant ,2016,5902.05,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1016A0BP,Consommation finale,2016,6166.527,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1016A0BQ,Consommation finale a prix constant ,2016,5216.98,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1017A0BP,Consommation publique ,2016,720.195,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1017A0BQ,Consommation publique a prix constant ,2016,603.23,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1018A0BP,Consommation privee ,2016,5446.332,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1018A0BQ,Consommation privee a prix constant ,2016,4613.74,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1019A0BP,Formation brute de capital fixe (FBCF) ,2016,1381.606,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1019A0BQ,Formation brute de capital fixe a prix constant ,2016,1468.34,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1020A0BP,Formation brute de capital fixe privee ,2016,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1021A0BP,Formation brute de capital fixe publique ,2016,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1022A0BP,Variation de stocks ,2016,38.497,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1022A0BQ,Variation de stocks a prix constant ,2016,53.22,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1023A0BP,Exportation des biens et services non facteurs ,2016,1262.2,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1023A0BQ,Exportation des biens et services non facteurs a prix constant ,2016,1133.93,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1024A0BP,Importation des biens et services non facteurs ,2016,1843.6,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1024A0BQ,Importation des biens et services non facteurs a prix constant ,2016,1970.42,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1025A0BP,Deflateur du PIB,2016,100.684,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1026A0BP,Produit national brut,2016,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1036A0BP,Epargne interieure ,2016,838.703,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1037A0BP,Investissement,2016,1420.103,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1038A0BP,valeur ajoutee du secteur primaire,2016,1944.206,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1038A0BQ,valeur ajoutee du secteur primaire a prix constant ,2016,1668.12,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1039A0BP,valeur ajoutee du secteur secondaire ,2016,1099.966,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1039A0BQ,valeur ajoutee du secteur secondaire a prix constant ,2016,1064.27,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1040A0BP,valeur ajoutee du secteur tertiaire ,2016,3961.058,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1040A0BQ,valeur ajoutee a prix constant du secteur tertiaire ,2016,3218.83,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1041A0BP,Taux de croissance du PIB réel,2016,3.34,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1042A0BP,Taux d'investissement,2016,20.272,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1043A0BP,Taux d'epargne interieure,2016,11.973,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1044A0BP,              Poids (%) : Secteur primaire,2016,27.8,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1045A0BP,                                 Secteur secondaire,2016,15.7,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1046A0BP,                                 Secteur tertiaire,2016,56.5,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1047A0BP,              Contribution a la croissance : Primaire,2016,2.4,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1048A0BP,              Contribution a la croissance : Secondaire,2016,0.1,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1049A0BP,              Contribution a la croissance : Tertiaire,2016,0.8,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1050A0BP,Taux d'epargne interieure publique,2016,0.5,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1051A0BP,Taux d'investissement public,2016,4.3,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1003A0BP,valeur ajoutee du secteur des extractions ,2017,24.312,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1004A0BP,valeur ajoutee des industries ,2017,712.177,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1005A0BP,"Valeur ajoutee des gaz, eau, electricite",2017,59.927,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1006A0BP,Valeur ajoutee des bÃ¢timents et travaux publics aux PIB,2017,329.298,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1008A0BP,valeur ajoutee du commerce ,2017,1008.605,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1009A0BP,"Valeur ajoutee des transports, entrepots et communications",2017,791.265,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1010A0BP,valeur ajoutee des autres services marchands ,2017,913.682,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1011A0BP,Droits et taxes a l'importation,2017,555.879,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1011A0BQ,Droits et taxes à l'importation à prix constant,2017,523.25,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1012A0BP,PIB marchand ,2017,6526.225,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1012A0BQ,PIB marchand a prix constant ,2017,5505.69,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1013A0BP,PIB non marchand ,2017,889.2,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1013A0BQ,PIB non marchand a prix constant ,2017,722.81,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1014A0BP,Produit interieur brut aux coÃ»ts des facteurs calcule,2017,6888.866,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1014A0BQ,Produit interieur brut aux coÃ»ts des facteurs a prix constant,2017,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1015A0BP,PRODUIT INTERIEUR BRUT (PIB) NOMINAL,2017,7415.425,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1015A0BQ,PIB a prix constant ,2017,6234.07,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1016A0BP,Consommation finale,2017,6610.336,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1016A0BQ,Consommation finale a prix constant ,2017,5500.58,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1017A0BP,Consommation publique ,2017,819.22,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1017A0BQ,Consommation publique a prix constant ,2017,683.5,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1018A0BP,Consommation privee ,2017,5791.116,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1018A0BQ,Consommation privee a prix constant ,2017,4817.08,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1019A0BP,Formation brute de capital fixe (FBCF) ,2017,1401.252,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1019A0BQ,Formation brute de capital fixe a prix constant ,2017,1552.98,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1020A0BP,Formation brute de capital fixe privee ,2017,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1021A0BP,Formation brute de capital fixe publique ,2017,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1022A0BP,Variation de stocks ,2017,43.737,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1022A0BQ,Variation de stocks a prix constant ,2017,58.08,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1023A0BP,Exportation des biens et services non facteurs ,2017,1483.7,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1023A0BQ,Exportation des biens et services non facteurs a prix constant ,2017,1296.82,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1024A0BP,Importation des biens et services non facteurs ,2017,2123.6,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1024A0BQ,Importation des biens et services non facteurs a prix constant ,2017,2174.4,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1025A0BP,Deflateur du PIB,2017,100.218,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1026A0BP,Produit national brut,2017,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1036A0BP,Epargne interieure ,2017,805.089,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1037A0BP,Investissement,2017,1444.989,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1038A0BP,valeur ajoutee du secteur primaire,2017,2131.08,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1038A0BQ,valeur ajoutee du secteur primaire a prix constant ,2017,1798.86,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1039A0BP,valeur ajoutee du secteur secondaire ,2017,1125.714,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1039A0BQ,valeur ajoutee du secteur secondaire a prix constant ,2017,1113.38,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1040A0BP,valeur ajoutee du secteur tertiaire ,2017,4158.631,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1040A0BQ,valeur ajoutee a prix constant du secteur tertiaire ,2017,3347.87,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1041A0BP,Taux de croissance du PIB réel,2017,5.626,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1042A0BP,Taux d'investissement,2017,19.486,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1043A0BP,Taux d'epargne interieure,2017,10.857,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1044A0BP,              Poids (%) : Secteur primaire,2017,28.5,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1045A0BP,                                 Secteur secondaire,2017,15.1,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1046A0BP,                                 Secteur tertiaire,2017,56.4,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1047A0BP,              Contribution a la croissance : Primaire,2017,2.1,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1048A0BP,              Contribution a la croissance : Secondaire,2017,0.1,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1049A0BP,              Contribution a la croissance : Tertiaire,2017,3.5,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1050A0BP,Taux d'epargne interieure publique,2017,1.7,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1051A0BP,Taux d'investissement public,2017,6.7,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1003A0BP,valeur ajoutee du secteur des extractions ,2018,25.662,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1004A0BP,valeur ajoutee des industries ,2018,741.222,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1005A0BP,"Valeur ajoutee des gaz, eau, electricite",2018,57.654,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1006A0BP,Valeur ajoutee des bÃ¢timents et travaux publics aux PIB,2018,361.031,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1008A0BP,valeur ajoutee du commerce ,2018,1009.555,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1009A0BP,"Valeur ajoutee des transports, entrepots et communications",2018,874.537,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1010A0BP,valeur ajoutee des autres services marchands ,2018,952.456,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1011A0BP,Droits et taxes a l'importation,2018,710.121,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1011A0BQ,Droits et taxes à l'importation à prix constant,2018,649.47,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1012A0BP,PIB marchand ,2018,7046.033,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1012A0BQ,PIB marchand a prix constant ,2018,5900.4,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1013A0BP,PIB non marchand ,2018,918.52,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1013A0BQ,PIB non marchand a prix constant ,2018,739.45,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1014A0BP,Produit interieur brut aux coÃ»ts des facteurs calcule,2018,7254.432,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1014A0BQ,Produit interieur brut aux coÃ»ts des facteurs a prix constant,2018,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1015A0BP,PRODUIT INTERIEUR BRUT (PIB) NOMINAL,2018,7964.553,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1015A0BQ,PIB a prix constant ,2018,6644.21,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1016A0BP,Consommation finale,2018,6743.78,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1016A0BQ,Consommation finale a prix constant ,2018,5613.98,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1017A0BP,Consommation publique ,2018,859.346,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1017A0BQ,Consommation publique a prix constant ,2018,711.25,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1018A0BP,Consommation privee ,2018,5884.434,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1018A0BQ,Consommation privee a prix constant ,2018,4902.73,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1019A0BP,Formation brute de capital fixe (FBCF) ,2018,1579.847,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1019A0BQ,Formation brute de capital fixe a prix constant ,2018,1717.79,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1020A0BP,Formation brute de capital fixe privee ,2018,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1021A0BP,Formation brute de capital fixe publique ,2018,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1022A0BP,Variation de stocks ,2018,96.926,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1022A0BQ,Variation de stocks a prix constant ,2018,126.82,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1023A0BP,Exportation des biens et services non facteurs ,2018,2122.2,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1023A0BQ,Exportation des biens et services non facteurs a prix constant ,2018,1301.18,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1024A0BP,Importation des biens et services non facteurs ,2018,2578.2,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1024A0BQ,Importation des biens et services non facteurs a prix constant ,2018,2115.56,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1025A0BP,Deflateur du PIB,2018,100.775,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1026A0BP,Produit national brut,2018,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1036A0BP,Epargne interieure ,2018,1220.773,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1037A0BP,Investissement,2018,1676.773,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1038A0BP,valeur ajoutee du secteur primaire,2018,2313.795,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1038A0BQ,valeur ajoutee du secteur primaire a prix constant ,2018,1925.52,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1039A0BP,valeur ajoutee du secteur secondaire ,2018,1185.569,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1039A0BQ,valeur ajoutee du secteur secondaire a prix constant ,2018,1183.65,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1040A0BP,valeur ajoutee du secteur tertiaire ,2018,4465.189,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1040A0BQ,valeur ajoutee a prix constant du secteur tertiaire ,2018,3495.19,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1041A0BP,Taux de croissance du PIB réel,2018,6.579,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1042A0BP,Taux d'investissement,2018,21.053,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1043A0BP,Taux d'epargne interieure,2018,15.328,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1044A0BP,              Poids (%) : Secteur primaire,2018,28.1,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1045A0BP,                                 Secteur secondaire,2018,14.6,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1046A0BP,                                 Secteur tertiaire,2018,57.3,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1047A0BP,              Contribution a la croissance : Primaire,2018,2.1,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1048A0BP,              Contribution a la croissance : Secondaire,2018,0.7,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1049A0BP,              Contribution a la croissance : Tertiaire,2018,3.9,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1050A0BP,Taux d'epargne interieure publique,2018,2.2,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1051A0BP,Taux d'investissement public,2018,5.6,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1003A0BP,valeur ajoutee du secteur des extractions ,2019,28.822,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1004A0BP,valeur ajoutee des industries ,2019,726.655,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1005A0BP,"Valeur ajoutee des gaz, eau, electricite",2019,68.55,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1006A0BP,Valeur ajoutee des bÃ¢timents et travaux publics aux PIB,2019,476.268,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1008A0BP,valeur ajoutee du commerce ,2019,1099.568,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1009A0BP,"Valeur ajoutee des transports, entrepots et communications",2019,1014.23,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1010A0BP,valeur ajoutee des autres services marchands ,2019,943.156,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1011A0BP,Droits et taxes a l'importation,2019,699.484,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1011A0BQ,Droits et taxes à l'importation à prix constant,2019,625.75,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1012A0BP,PIB marchand ,2019,7589.671,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1012A0BQ,PIB marchand a prix constant ,2019,6299.73,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1013A0BP,PIB non marchand ,2019,1021.143,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1013A0BQ,PIB non marchand a prix constant ,2019,809.98,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1014A0BP,Produit interieur brut aux coÃ»ts des facteurs calcule,2019,7911.33,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1014A0BQ,Produit interieur brut aux coÃ»ts des facteurs a prix constant,2019,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1015A0BP,PRODUIT INTERIEUR BRUT (PIB) NOMINAL,2019,8610.814,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1015A0BQ,PIB a prix constant ,2019,7115.31,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1016A0BP,Consommation finale,2019,7165.721,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1016A0BQ,Consommation finale a prix constant ,2019,5889.3,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1017A0BP,Consommation publique ,2019,911.339,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1017A0BQ,Consommation publique a prix constant ,2019,745.42,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1018A0BP,Consommation privee ,2019,6254.382,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1018A0BQ,Consommation privee a prix constant ,2019,5143.88,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1019A0BP,Formation brute de capital fixe (FBCF) ,2019,1739.01,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1019A0BQ,Formation brute de capital fixe a prix constant ,2019,1898.75,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1020A0BP,Formation brute de capital fixe privee ,2019,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1021A0BP,Formation brute de capital fixe publique ,2019,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1022A0BP,Variation de stocks ,2019,129.083,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1022A0BQ,Variation de stocks a prix constant ,2019,153.55,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1023A0BP,Exportation des biens et services non facteurs ,2019,2100.5,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1023A0BQ,Exportation des biens et services non facteurs a prix constant ,2019,1395.49,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1024A0BP,Importation des biens et services non facteurs ,2019,2523.5,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1024A0BQ,Importation des biens et services non facteurs a prix constant ,2019,2221.78,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1025A0BP,Deflateur du PIB,2019,100.956,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1026A0BP,Produit national brut,2019,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1036A0BP,Epargne interieure ,2019,1445.093,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1037A0BP,Investissement,2019,1868.093,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1038A0BP,valeur ajoutee du secteur primaire,2019,2532.938,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1038A0BQ,valeur ajoutee du secteur primaire a prix constant ,2019,2034.68,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1039A0BP,valeur ajoutee du secteur secondaire ,2019,1300.295,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1039A0BQ,valeur ajoutee du secteur secondaire a prix constant ,2019,1423.11,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1040A0BP,valeur ajoutee du secteur tertiaire ,2019,4777.581,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1040A0BQ,valeur ajoutee a prix constant du secteur tertiaire ,2019,3637.71,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1041A0BP,Taux de croissance du PIB réel,2019,7.09,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1042A0BP,Taux d'investissement,2019,21.695,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1043A0BP,Taux d'epargne interieure,2019,16.782,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1044A0BP,              Poids (%) : Secteur primaire,2019,26.9,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1045A0BP,                                 Secteur secondaire,2019,16.3,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1046A0BP,                                 Secteur tertiaire,2019,56.8,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1047A0BP,              Contribution a la croissance : Primaire,2019,1.5,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1048A0BP,              Contribution a la croissance : Secondaire,2019,2.0,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1049A0BP,              Contribution a la croissance : Tertiaire,2019,3.4,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1050A0BP,Taux d'epargne interieure publique,2019,2.2,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1051A0BP,Taux d'investissement public,2019,3.9,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1003A0BP,valeur ajoutee du secteur des extractions ,2020,39.079,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1004A0BP,valeur ajoutee des industries ,2020,872.766,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1005A0BP,"Valeur ajoutee des gaz, eau, electricite",2020,71.207,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1006A0BP,Valeur ajoutee des bÃ¢timents et travaux publics aux PIB,2020,484.533,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1008A0BP,valeur ajoutee du commerce ,2020,1057.963,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1009A0BP,"Valeur ajoutee des transports, entrepots et communications",2020,1013.083,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1010A0BP,valeur ajoutee des autres services marchands ,2020,1133.888,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1011A0BP,Droits et taxes a l'importation,2020,784.032,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1011A0BQ,Droits et taxes à l'importation à prix constant,2020,774.22,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1012A0BP,PIB marchand ,2020,7898.764,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1012A0BQ,PIB marchand a prix constant ,2020,6486.31,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1013A0BP,PIB non marchand ,2020,1110.046,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1013A0BQ,PIB non marchand a prix constant ,2020,890.39,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1014A0BP,Produit interieur brut aux coÃ»ts des facteurs calcule,2020,8224.779,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1014A0BQ,Produit interieur brut aux coÃ»ts des facteurs a prix constant,2020,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1015A0BP,PRODUIT INTERIEUR BRUT (PIB) NOMINAL,2020,9008.8,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1015A0BQ,PIB a prix constant ,2020,7385.06,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1016A0BP,Consommation finale,2020,7157.901,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1016A0BQ,Consommation finale a prix constant ,2020,5855.85,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1017A0BP,Consommation publique ,2020,1026.947,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1017A0BQ,Consommation publique a prix constant ,2020,828.38,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1018A0BP,Consommation privee ,2020,6130.954,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1018A0BQ,Consommation privee a prix constant ,2020,5027.47,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1019A0BP,Formation brute de capital fixe (FBCF) ,2020,2062.642,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1019A0BQ,Formation brute de capital fixe a prix constant ,2020,2411.39,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1020A0BP,Formation brute de capital fixe privee ,2020,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1021A0BP,Formation brute de capital fixe publique ,2020,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1022A0BP,Variation de stocks ,2020,38.497,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1022A0BQ,Variation de stocks a prix constant ,2020,38.05,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1023A0BP,Exportation des biens et services non facteurs ,2020,2013.592,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1023A0BQ,Exportation des biens et services non facteurs a prix constant ,2020,1038.27,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1024A0BP,Importation des biens et services non facteurs ,2020,2263.822,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1024A0BQ,Importation des biens et services non facteurs a prix constant ,2020,1958.5,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1025A0BP,Deflateur du PIB,2020,100.801,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1026A0BP,Produit national brut,2020,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1036A0BP,Epargne interieure ,2020,1850.9,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1037A0BP,Investissement,2020,2101.1,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1038A0BP,valeur ajoutee du secteur primaire,2020,2442.214,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1038A0BQ,valeur ajoutee du secteur primaire a prix constant ,2020,2060.67,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1039A0BP,valeur ajoutee du secteur secondaire ,2020,1467.585,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1039A0BQ,valeur ajoutee du secteur secondaire a prix constant ,2020,1338.89,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1040A0BP,valeur ajoutee du secteur tertiaire ,2020,5099.012,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1040A0BQ,valeur ajoutee a prix constant du secteur tertiaire ,2020,3800.47,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1041A0BP,Taux de croissance du PIB réel,2020,3.8,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1042A0BP,Taux d'investissement,2020,23.3,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1043A0BP,Taux d'epargne interieure,2020,20.5,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1044A0BP,              Poids (%) : Secteur primaire,2020,27.1,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1045A0BP,                                 Secteur secondaire,2020,16.3,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1046A0BP,                                 Secteur tertiaire,2020,56.6,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1047A0BP,              Contribution a la croissance : Primaire,2020,0.4,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1048A0BP,              Contribution a la croissance : Secondaire,2020,1.1,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1049A0BP,              Contribution a la croissance : Tertiaire,2020,4.5,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1050A0BP,Taux d'epargne interieure publique,2020,0.5,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1051A0BP,Taux d'investissement public,2020,6.9,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1003A0BP,valeur ajoutee du secteur des extractions ,2021,40.422,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1004A0BP,valeur ajoutee des industries ,2021,929.936,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1005A0BP,"Valeur ajoutee des gaz, eau, electricite",2021,81.189,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1006A0BP,Valeur ajoutee des bÃ¢timents et travaux publics aux PIB,2021,563.854,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1008A0BP,valeur ajoutee du commerce ,2021,1160.073,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1009A0BP,"Valeur ajoutee des transports, entrepots et communications",2021,875.504,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1010A0BP,valeur ajoutee des autres services marchands ,2021,1242.486,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1011A0BP,Droits et taxes a l'importation,2021,894.514,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1011A0BQ,Droits et taxes à l'importation à prix constant,2021,870.78,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1012A0BP,PIB marchand ,2021,8586.581,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1012A0BQ,PIB marchand a prix constant ,2021,6945.86,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1013A0BP,PIB non marchand ,2021,1223.113,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1013A0BQ,PIB non marchand a prix constant ,2021,958.46,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1014A0BP,Produit interieur brut aux coÃ»ts des facteurs calcule,2021,8915.18,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1014A0BQ,Produit interieur brut aux coÃ»ts des facteurs a prix constant,2021,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1015A0BP,PRODUIT INTERIEUR BRUT (PIB) NOMINAL,2021,9809.7,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1015A0BQ,PIB a prix constant ,2021,7913.49,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1016A0BP,Consommation finale,2021,7589.43,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1016A0BQ,Consommation finale a prix constant ,2021,6145.18,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1017A0BP,Consommation publique ,2021,988.421,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1017A0BQ,Consommation publique a prix constant ,2021,898.93,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1018A0BP,Consommation privee ,2021,6601.008,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1018A0BQ,Consommation privee a prix constant ,2021,5246.24,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1019A0BP,Formation brute de capital fixe (FBCF) ,2021,2608.721,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1019A0BQ,Formation brute de capital fixe a prix constant ,2021,2841.09,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1020A0BP,Formation brute de capital fixe privee ,2021,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1021A0BP,Formation brute de capital fixe publique ,2021,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1022A0BP,Variation de stocks ,2021,39.55,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1022A0BQ,Variation de stocks a prix constant ,2021,46.03,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1023A0BP,Exportation des biens et services non facteurs ,2021,2303.669,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1023A0BQ,Exportation des biens et services non facteurs a prix constant ,2021,1168.58,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1024A0BP,Importation des biens et services non facteurs ,2021,2731.676,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1024A0BQ,Importation des biens et services non facteurs a prix constant ,2021,2287.39,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1025A0BP,Deflateur du PIB,2021,101.619,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1026A0BP,Produit national brut,2021,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1036A0BP,Epargne interieure ,2021,2220.3,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1037A0BP,Investissement,2021,2648.3,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1038A0BP,valeur ajoutee du secteur primaire,2021,2798.603,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1038A0BQ,valeur ajoutee du secteur primaire a prix constant ,2021,2167.78,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1039A0BP,valeur ajoutee du secteur secondaire ,2021,1615.402,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1039A0BQ,valeur ajoutee du secteur secondaire a prix constant ,2021,1460.95,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1040A0BP,valeur ajoutee du secteur tertiaire ,2021,5395.69,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1040A0BQ,valeur ajoutee a prix constant du secteur tertiaire ,2021,4039.5,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1041A0BP,Taux de croissance du PIB réel,2021,7.2,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1042A0BP,Taux d'investissement,2021,27.0,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1043A0BP,Taux d'epargne interieure,2021,22.6,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1044A0BP,              Poids (%) : Secteur primaire,2021,28.5,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1045A0BP,                                 Secteur secondaire,2021,16.5,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1046A0BP,                                 Secteur tertiaire,2021,55.0,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1047A0BP,              Contribution a la croissance : Primaire,2021,1.4,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1048A0BP,              Contribution a la croissance : Secondaire,2021,1.5,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1049A0BP,              Contribution a la croissance : Tertiaire,2021,4.3,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1050A0BP,Taux d'epargne interieure publique,2021,1.5,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1051A0BP,Taux d'investissement public,2021,8.2,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1003A0BP,valeur ajoutee du secteur des extractions ,2022,43.994,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1004A0BP,valeur ajoutee des industries ,2022,1066.261,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1005A0BP,"Valeur ajoutee des gaz, eau, electricite",2022,93.552,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1006A0BP,Valeur ajoutee des bÃ¢timents et travaux publics aux PIB,2022,643.383,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1008A0BP,valeur ajoutee du commerce ,2022,1247.737,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1009A0BP,"Valeur ajoutee des transports, entrepots et communications",2022,1151.449,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1010A0BP,valeur ajoutee des autres services marchands ,2022,1341.031,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1011A0BP,Droits et taxes a l'importation,2022,997.765,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1011A0BQ,Droits et taxes à l'importation à prix constant,2022,947.55,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1012A0BP,PIB marchand ,2022,9504.649,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1012A0BQ,PIB marchand a prix constant ,2022,7373.36,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1013A0BP,PIB non marchand ,2022,1349.859,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1013A0BQ,PIB non marchand a prix constant ,2022,1024.91,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1014A0BP,Produit interieur brut aux coÃ»ts des facteurs calcule,2022,9856.743,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1014A0BQ,Produit interieur brut aux coÃ»ts des facteurs a prix constant,2022,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1015A0BP,PRODUIT INTERIEUR BRUT (PIB) NOMINAL,2022,10854.5,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1015A0BQ,PIB a prix constant ,2022,8408.34,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1016A0BP,Consommation finale,2022,8111.694,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1016A0BQ,Consommation finale a prix constant ,2022,6593.07,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1017A0BP,Consommation publique ,2022,1091.729,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1017A0BQ,Consommation publique a prix constant ,2022,930.22,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1018A0BP,Consommation privee ,2022,7019.965,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1018A0BQ,Consommation privee a prix constant ,2022,5662.85,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1019A0BP,Formation brute de capital fixe (FBCF) ,2022,3335.897,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1019A0BQ,Formation brute de capital fixe a prix constant ,2022,2613.59,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1020A0BP,Formation brute de capital fixe privee ,2022,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1021A0BP,Formation brute de capital fixe publique ,2022,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1022A0BP,Variation de stocks ,2022,45.073,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1022A0BQ,Variation de stocks a prix constant ,2022,46.12,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1023A0BP,Exportation des biens et services non facteurs ,2022,2660.592,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1023A0BQ,Exportation des biens et services non facteurs a prix constant ,2022,1337.73,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1024A0BP,Importation des biens et services non facteurs ,2022,3298.749,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1024A0BQ,Importation des biens et services non facteurs a prix constant ,2022,2182.16,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1025A0BP,Deflateur du PIB,2022,104.139,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1026A0BP,Produit national brut,2022,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1036A0BP,Epargne interieure ,2022,2742.8,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1037A0BP,Investissement,2022,3381.0,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1038A0BP,valeur ajoutee du secteur primaire,2022,2919.477,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1038A0BQ,valeur ajoutee du secteur primaire a prix constant ,2022,2272.34,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1039A0BP,valeur ajoutee du secteur secondaire ,2022,1847.189,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1039A0BQ,valeur ajoutee du secteur secondaire a prix constant ,2022,1576.21,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1040A0BP,valeur ajoutee du secteur tertiaire ,2022,6087.842,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1040A0BQ,valeur ajoutee a prix constant du secteur tertiaire ,2022,4268.5,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1041A0BP,Taux de croissance du PIB réel,2022,6.3,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1042A0BP,Taux d'investissement,2022,31.1,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1043A0BP,Taux d'epargne interieure,2022,25.3,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1044A0BP,              Poids (%) : Secteur primaire,2022,26.9,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1045A0BP,                                 Secteur secondaire,2022,17.0,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1046A0BP,                                 Secteur tertiaire,2022,56.1,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1047A0BP,              Contribution a la croissance : Primaire,2022,1.3,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1048A0BP,              Contribution a la croissance : Secondaire,2022,1.3,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1049A0BP,              Contribution a la croissance : Tertiaire,2022,3.7,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1050A0BP,Taux d'epargne interieure publique,2022,2.8,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1051A0BP,Taux d'investissement public,2022,8.8,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1003A0BP,valeur ajoutee du secteur des extractions ,2023,46.882,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1004A0BP,valeur ajoutee des industries ,2023,1200.928,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1005A0BP,"Valeur ajoutee des gaz, eau, electricite",2023,103.641,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1006A0BP,Valeur ajoutee des bÃ¢timents et travaux publics aux PIB,2023,713.514,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1008A0BP,valeur ajoutee du commerce ,2023,1339.678,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1009A0BP,"Valeur ajoutee des transports, entrepots et communications",2023,1391.315,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1010A0BP,valeur ajoutee des autres services marchands ,2023,1479.967,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1011A0BP,Droits et taxes a l'importation,2023,1142.643,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1011A0BQ,Droits et taxes à l'importation à prix constant,2023,1013.21,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1012A0BP,PIB marchand ,2023,10450.274,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1012A0BQ,PIB marchand a prix constant ,2023,7816.61,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1013A0BP,PIB non marchand ,2023,1484.622,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1013A0BQ,PIB non marchand a prix constant ,2023,1113.95,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1014A0BP,Produit interieur brut aux coÃ»ts des facteurs calcule,2023,10792.253,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1014A0BQ,Produit interieur brut aux coÃ»ts des facteurs a prix constant,2023,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1015A0BP,PRODUIT INTERIEUR BRUT (PIB) NOMINAL,2023,11934.9,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1015A0BQ,PIB a prix constant ,2023,8942.51,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1016A0BP,Consommation finale,2023,8831.769,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1016A0BQ,Consommation finale a prix constant ,2023,6881.31,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1017A0BP,Consommation publique ,2023,1134.316,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1017A0BQ,Consommation publique a prix constant ,2023,934.35,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1018A0BP,Consommation privee ,2023,7697.453,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1018A0BQ,Consommation privee a prix constant ,2023,5946.96,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1019A0BP,Formation brute de capital fixe (FBCF) ,2023,4072.388,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1019A0BQ,Formation brute de capital fixe a prix constant ,2023,3025.38,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1020A0BP,Formation brute de capital fixe privee ,2023,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1021A0BP,Formation brute de capital fixe publique ,2023,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1022A0BP,Variation de stocks ,2023,48.839,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1022A0BQ,Variation de stocks a prix constant ,2023,50.53,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1023A0BP,Exportation des biens et services non facteurs ,2023,2736.7,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1023A0BQ,Exportation des biens et services non facteurs a prix constant ,2023,1395.21,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1024A0BP,Importation des biens et services non facteurs ,2023,3754.8,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1024A0BQ,Importation des biens et services non facteurs a prix constant ,2023,2409.91,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1025A0BP,Deflateur du PIB,2023,103.385,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1026A0BP,Produit national brut,2023,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1036A0BP,Epargne interieure ,2023,3103.1,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1037A0BP,Investissement,2023,4121.2,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1038A0BP,valeur ajoutee du secteur primaire,2023,3031.705,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1038A0BQ,valeur ajoutee du secteur primaire a prix constant ,2023,2387.66,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1039A0BP,valeur ajoutee du secteur secondaire ,2023,2064.966,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1039A0BQ,valeur ajoutee du secteur secondaire a prix constant ,2023,1691.13,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1040A0BP,valeur ajoutee du secteur tertiaire ,2023,6838.225,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1040A0BQ,valeur ajoutee a prix constant du secteur tertiaire ,2023,4518.95,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1041A0BP,Taux de croissance du PIB réel,2023,6.4,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1042A0BP,Taux d'investissement,2023,34.5,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1043A0BP,Taux d'epargne interieure,2023,26.0,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1044A0BP,              Poids (%) : Secteur primaire,2023,25.4,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1045A0BP,                                 Secteur secondaire,2023,17.3,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1046A0BP,                                 Secteur tertiaire,2023,57.3,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1047A0BP,              Contribution a la croissance : Primaire,2023,1.4,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1048A0BP,              Contribution a la croissance : Secondaire,2023,1.2,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1049A0BP,              Contribution a la croissance : Tertiaire,2023,3.8,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1050A0BP,Taux d'epargne interieure publique,2023,3.6,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1051A0BP,Taux d'investissement public,2023,8.5,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1003A0BP,valeur ajoutee du secteur des extractions ,2024,51.127,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1004A0BP,valeur ajoutee des industries ,2024,1325.32,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1005A0BP,"Valeur ajoutee des gaz, eau, electricite",2024,112.367,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1006A0BP,Valeur ajoutee des bÃ¢timents et travaux publics aux PIB,2024,775.582,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1008A0BP,valeur ajoutee du commerce ,2024,1512.172,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1009A0BP,"Valeur ajoutee des transports, entrepots et communications",2024,1615.958,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1010A0BP,valeur ajoutee des autres services marchands ,2024,1615.139,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1011A0BP,Droits et taxes a l'importation,2024,1238.118,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1011A0BQ,Droits et taxes à l'importation à prix constant,2024,1088.15,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1012A0BP,PIB marchand ,2024,11402.184,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1012A0BQ,PIB marchand a prix constant ,2024,8369.65,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1013A0BP,PIB non marchand ,2024,1623.718,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1013A0BQ,PIB non marchand a prix constant ,2024,1225.03,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1014A0BP,Produit interieur brut aux coÃ»ts des facteurs calcule,2024,11787.783,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1014A0BQ,Produit interieur brut aux coÃ»ts des facteurs a prix constant,2024,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1015A0BP,PRODUIT INTERIEUR BRUT (PIB) NOMINAL,2024,13025.9,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1015A0BQ,PIB a prix constant ,2024,9608.96,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1016A0BP,Consommation finale,2024,8844.171,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1016A0BQ,Consommation finale a prix constant ,2024,7145.99,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1017A0BP,Consommation publique ,2024,1174.204,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1017A0BQ,Consommation publique a prix constant ,2024,943.06,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1018A0BP,Consommation privee ,2024,7669.967,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1018A0BQ,Consommation privee a prix constant ,2024,6202.93,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1019A0BP,Formation brute de capital fixe (FBCF) ,2024,5026.249,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1019A0BQ,Formation brute de capital fixe a prix constant ,2024,3346.2,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1020A0BP,Formation brute de capital fixe privee ,2024,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1021A0BP,Formation brute de capital fixe publique ,2024,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1022A0BP,Variation de stocks ,2024,51.642,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1022A0BQ,Variation de stocks a prix constant ,2024,52.13,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1023A0BP,Exportation des biens et services non facteurs ,2024,2665.455,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1023A0BQ,Exportation des biens et services non facteurs a prix constant ,2024,1456.37,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1024A0BP,Importation des biens et services non facteurs ,2024,3561.615,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1024A0BQ,Importation des biens et services non facteurs a prix constant ,2024,2391.72,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1025A0BP,Deflateur du PIB,2024,101.572,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1026A0BP,Produit national brut,2024,,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1036A0BP,Epargne interieure ,2024,4181.7,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1037A0BP,Investissement,2024,5077.9,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1038A0BP,valeur ajoutee du secteur primaire,2024,3156.401,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1038A0BQ,valeur ajoutee du secteur primaire a prix constant ,2024,2528.74,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1039A0BP,valeur ajoutee du secteur secondaire ,2024,2264.396,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1039A0BQ,valeur ajoutee du secteur secondaire a prix constant ,2024,1854.5,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1040A0BP,valeur ajoutee du secteur tertiaire ,2024,7605.105,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1040A0BQ,valeur ajoutee a prix constant du secteur tertiaire ,2024,4818.05,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1041A0BP,Taux de croissance du PIB réel,2024,7.5,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1042A0BP,Taux d'investissement,2024,39.0,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1043A0BP,Taux d'epargne interieure,2024,32.1,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1044A0BP,              Poids (%) : Secteur primaire,2024,24.2,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1045A0BP,                                 Secteur secondaire,2024,17.4,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1046A0BP,                                 Secteur tertiaire,2024,58.4,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1047A0BP,              Contribution a la croissance : Primaire,2024,1.6,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1048A0BP,              Contribution a la croissance : Secondaire,2024,1.6,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1049A0BP,              Contribution a la croissance : Tertiaire,2024,4.3,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1050A0BP,Taux d'epargne interieure publique,2024,3.9,BCEAO EDEN,Benin,,,,,,,,,
+BBBSR1051A0BP,Taux d'investissement public,2024,7.9,BCEAO EDEN,Benin,,,,,,,,,
+,SP.POP.TOTL,2024,14462724.0,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2024,,,0.0,,,,
+,SP.POP.TOTL,2023,14111034.0,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2023,,,0.0,,,,
+,SP.POP.TOTL,2022,13759501.0,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2022,,,0.0,,,,
+,SP.POP.TOTL,2021,13413417.0,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2021,,,0.0,,,,
+,SP.POP.TOTL,2020,13070169.0,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2020,,,0.0,,,,
+,SP.POP.TOTL,2019,12726755.0,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2019,,,0.0,,,,
+,SP.POP.TOTL,2018,12383347.0,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2018,,,0.0,,,,
+,SP.POP.TOTL,2017,12039780.0,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2017,,,0.0,,,,
+,SP.POP.TOTL,2016,11697842.0,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2016,,,0.0,,,,
+,SP.POP.TOTL,2015,11360681.0,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2015,,,0.0,,,,
+,NY.GDP.PCAP.CD,2024,1485.38018980894,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2024,,,1.0,,,,
+,NY.GDP.PCAP.CD,2023,1394.17784663045,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2023,,,1.0,,,,
+,NY.GDP.PCAP.CD,2022,1266.42710981159,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2022,,,1.0,,,,
+,NY.GDP.PCAP.CD,2021,1318.65158107487,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2021,,,1.0,,,,
+,NY.GDP.PCAP.CD,2020,1200.19426631122,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2020,,,1.0,,,,
+,NY.GDP.PCAP.CD,2019,1130.82135339795,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2019,,,1.0,,,,
+,NY.GDP.PCAP.CD,2018,1151.7409703472,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2018,,,1.0,,,,
+,NY.GDP.PCAP.CD,2017,1054.97408066814,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2017,,,1.0,,,,
+,NY.GDP.PCAP.CD,2016,1010.5338961993,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2016,,,1.0,,,,
+,NY.GDP.PCAP.CD,2015,1002.41886879614,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2015,,,1.0,,,,
+,SE.ADT.LITR.ZS,2024,,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2024,,,0.0,,,,
+,SE.ADT.LITR.ZS,2023,,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2023,,,0.0,,,,
+,SE.ADT.LITR.ZS,2022,47.0999984741211,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2022,,,0.0,,,,
+,SE.ADT.LITR.ZS,2021,43.834171295166,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2021,,,0.0,,,,
+,SE.ADT.LITR.ZS,2020,,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2020,,,0.0,,,,
+,SE.ADT.LITR.ZS,2019,,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2019,,,0.0,,,,
+,SE.ADT.LITR.ZS,2018,,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2018,,,0.0,,,,
+,SE.ADT.LITR.ZS,2017,38.871208190918,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2017,,,0.0,,,,
+,SE.ADT.LITR.ZS,2016,,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2016,,,0.0,,,,
+,SE.ADT.LITR.ZS,2015,,,"{'id': 'BJ', 'value': 'Benin'}",BEN,2015,,,0.0,,,,
+,,2015,,UN Population Division (WPP 2024),Benin,,,,,,5.32,59.123,11360681.0,
+,,2016,,UN Population Division (WPP 2024),Benin,,,,,,5.254,59.283,11697842.0,
+,,2017,,UN Population Division (WPP 2024),Benin,,,,,,5.155,59.528,12039780.0,
+,,2018,,UN Population Division (WPP 2024),Benin,,,,,,5.031,59.71,12383347.0,
+,,2019,,UN Population Division (WPP 2024),Benin,,,,,,4.9,59.888,12726755.0,
+,,2020,,UN Population Division (WPP 2024),Benin,,,,,,4.795,60.154,13070169.0,
+,,2021,,UN Population Division (WPP 2024),Benin,,,,,,4.707,59.61,13413417.0,
+,,2022,,UN Population Division (WPP 2024),Benin,,,,,,4.634,60.475,13759501.0,
+,,2023,,UN Population Division (WPP 2024),Benin,,,,,,4.556,60.774,14111034.0,
+,,2024,,UN Population Division (WPP 2024),Benin,,,,,,4.48,60.961,14462724.0,
+,female_literacy_rate,2022,36.4000015258789,World Bank Gender Data,,,,,,,,,,
+,female_literacy_rate,2021,33.1344985961914,World Bank Gender Data,,,,,,,,,,
+,female_literacy_rate,2017,28.5498504638672,World Bank Gender Data,,,,,,,,,,
+,male_literacy_rate,2022,57.9000015258789,World Bank Gender Data,,,,,,,,,,
+,male_literacy_rate,2021,56.4600715637207,World Bank Gender Data,,,,,,,,,,
+,male_literacy_rate,2017,51.0525016784668,World Bank Gender Data,,,,,,,,,,
+,female_labor_force,2024,74.321,World Bank Gender Data,,,,,,,,,,
+,female_labor_force,2023,74.183,World Bank Gender Data,,,,,,,,,,
+,female_labor_force,2022,74.264,World Bank Gender Data,,,,,,,,,,
+,female_labor_force,2021,74.791,World Bank Gender Data,,,,,,,,,,
+,female_labor_force,2020,73.677,World Bank Gender Data,,,,,,,,,,
+,female_labor_force,2019,74.325,World Bank Gender Data,,,,,,,,,,
+,female_labor_force,2018,73.755,World Bank Gender Data,,,,,,,,,,
+,female_labor_force,2017,73.179,World Bank Gender Data,,,,,,,,,,
+,female_labor_force,2016,72.597,World Bank Gender Data,,,,,,,,,,
+,female_labor_force,2015,72.007,World Bank Gender Data,,,,,,,,,,
+,population_total,2021,12535929.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,pop_0_4,2021,2131108.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,pop_5_9,2021,2093500.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,pop_10_14,2021,1629671.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,pop_15_19,2021,1278665.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,pop_20_24,2021,1078090.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,pop_25_29,2021,965267.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,pop_30_34,2021,814835.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,pop_35_39,2021,639332.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,pop_40_44,2021,513973.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,pop_45_49,2021,338470.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,pop_50_54,2021,325934.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,pop_55_59,2021,162967.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,pop_60_64,2021,200575.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,pop_65_69,2021,87752.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,pop_70_74,2021,100287.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,pop_75_79,2021,50144.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,pop_80_plus,2021,125359.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,population_2021,2021,1088923.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Alibori
+,population_2021,2021,969719.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Atacora
+,population_2021,2021,1755192.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Atlantique
+,population_2021,2021,1524242.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Borgou
+,population_2021,2021,900646.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Collines
+,population_2021,2021,935607.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Couffo
+,population_2021,2021,681789.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Donga
+,population_2021,2021,852361.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Littoral
+,population_2021,2021,624188.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Mono
+,population_2021,2021,1353016.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Ouémé
+,population_2021,2021,781261.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Plateau
+,population_2021,2021,1068985.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Zou
+,density_hbts_km2,2021,41.5,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Alibori
+,density_hbts_km2,2021,47.3,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Atacora
+,density_hbts_km2,2021,542.9,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Atlantique
+,density_hbts_km2,2021,59.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Borgou
+,density_hbts_km2,2021,64.7,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Collines
+,density_hbts_km2,2021,389.2,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Couffo
+,density_hbts_km2,2021,61.3,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Donga
+,density_hbts_km2,2021,10789.4,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Littoral
+,density_hbts_km2,2021,388.9,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Mono
+,density_hbts_km2,2021,1056.2,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Ouémé
+,density_hbts_km2,2021,239.4,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Plateau
+,density_hbts_km2,2021,203.9,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Zou
+,births_expected,2021,43621.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Alibori
+,births_expected,2021,37076.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Atacora
+,births_expected,2021,58402.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Atlantique
+,births_expected,2021,58144.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Borgou
+,births_expected,2021,33189.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Collines
+,births_expected,2021,34759.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Couffo
+,births_expected,2021,23104.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Donga
+,births_expected,2021,34145.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Littoral
+,births_expected,2021,25005.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Mono
+,births_expected,2021,54202.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Ouémé
+,births_expected,2021,31297.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Plateau
+,births_expected,2021,42822.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Zou
+,pregnancies_expected,2021,50164.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Alibori
+,pregnancies_expected,2021,42637.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Atacora
+,pregnancies_expected,2021,67162.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Atlantique
+,pregnancies_expected,2021,66865.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Borgou
+,pregnancies_expected,2021,38167.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Collines
+,pregnancies_expected,2021,39972.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Couffo
+,pregnancies_expected,2021,26570.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Donga
+,pregnancies_expected,2021,39267.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Littoral
+,pregnancies_expected,2021,28756.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Mono
+,pregnancies_expected,2021,62332.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Ouémé
+,pregnancies_expected,2021,35991.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Plateau
+,pregnancies_expected,2021,49245.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Zou
+,women_12_35_months,2021,112504.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Alibori
+,women_12_35_months,2021,93200.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Atacora
+,women_12_35_months,2021,147308.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Atlantique
+,women_12_35_months,2021,153283.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Borgou
+,women_12_35_months,2021,73138.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Collines
+,women_12_35_months,2021,78819.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Couffo
+,women_12_35_months,2021,58294.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Donga
+,women_12_35_months,2021,88293.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Littoral
+,women_12_35_months,2021,64563.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Mono
+,women_12_35_months,2021,139811.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Ouémé
+,women_12_35_months,2021,80810.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Plateau
+,women_12_35_months,2021,110500.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Zou
+,pop_0_11mois,2021,31818.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Alibori
+,pop_0_11mois,2021,30576.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Atacora
+,pop_0_11mois,2021,51402.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Atlantique
+,pop_0_11mois,2021,44703.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Borgou
+,pop_0_11mois,2021,26429.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Collines
+,pop_0_11mois,2021,27453.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Couffo
+,pop_0_11mois,2021,20002.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Donga
+,pop_0_11mois,2021,25000.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Littoral
+,pop_0_11mois,2021,18317.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Mono
+,pop_0_11mois,2021,39688.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Ouémé
+,pop_0_11mois,2021,22937.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Plateau
+,pop_0_11mois,2021,31358.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Zou
+,pop_1_4ans,2021,160179.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Alibori
+,pop_1_4ans,2021,133427.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Atacora
+,pop_1_4ans,2021,243522.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Atlantique
+,pop_1_4ans,2021,212872.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Borgou
+,pop_1_4ans,2021,124739.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Collines
+,pop_1_4ans,2021,129552.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Couffo
+,pop_1_4ans,2021,94527.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Donga
+,pop_1_4ans,2021,118127.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Littoral
+,pop_1_4ans,2021,86472.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Mono
+,pop_1_4ans,2021,187522.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Ouémé
+,pop_1_4ans,2021,108227.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Plateau
+,pop_1_4ans,2021,148127.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Zou
+,pop_5_9ans,2021,172676.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Alibori
+,pop_5_9ans,2021,150349.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Atacora
+,pop_5_9ans,2021,248825.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Atlantique
+,pop_5_9ans,2021,239202.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Borgou
+,pop_5_9ans,2021,132450.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Collines
+,pop_5_9ans,2021,137582.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Couffo
+,pop_5_9ans,2021,100447.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Donga
+,pop_5_9ans,2021,125107.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Littoral
+,pop_5_9ans,2021,91827.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Mono
+,pop_5_9ans,2021,198727.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Ouémé
+,pop_5_9ans,2021,114727.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Plateau
+,pop_5_9ans,2021,156927.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Zou
+,pop_10_14ans,2021,146497.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Alibori
+,pop_10_14ans,2021,133391.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Atacora
+,pop_10_14ans,2021,248005.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Atlantique
+,pop_10_14ans,2021,225002.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Borgou
+,pop_10_14ans,2021,126207.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Collines
+,pop_10_14ans,2021,130622.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Couffo
+,pop_10_14ans,2021,95107.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Donga
+,pop_10_14ans,2021,124287.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Littoral
+,pop_10_14ans,2021,87287.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Mono
+,pop_10_14ans,2021,188487.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Ouémé
+,pop_10_14ans,2021,108687.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Plateau
+,pop_10_14ans,2021,149087.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Zou
+,pop_15_19ans,2021,133129.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Alibori
+,pop_15_19ans,2021,112539.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Atacora
+,pop_15_19ans,2021,211019.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Atlantique
+,pop_15_19ans,2021,198829.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Borgou
+,pop_15_19ans,2021,109612.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Collines
+,pop_15_19ans,2021,115532.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Couffo
+,pop_15_19ans,2021,84207.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Donga
+,pop_15_19ans,2021,109827.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Littoral
+,pop_15_19ans,2021,77027.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Mono
+,pop_15_19ans,2021,166227.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Ouémé
+,pop_15_19ans,2021,95527.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Plateau
+,pop_15_19ans,2021,131527.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Zou
+,pop_20_24ans,2021,97694.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Alibori
+,pop_20_24ans,2021,82341.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Atacora
+,pop_20_24ans,2021,162357.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Atlantique
+,pop_20_24ans,2021,167080.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Borgou
+,pop_20_24ans,2021,84553.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Collines
+,pop_20_24ans,2021,95002.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Couffo
+,pop_20_24ans,2021,69204.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Donga
+,pop_20_24ans,2021,94507.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Littoral
+,pop_20_24ans,2021,63507.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Mono
+,pop_20_24ans,2021,143507.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Ouémé
+,pop_20_24ans,2021,82507.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Plateau
+,pop_20_24ans,2021,113507.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Zou
+,pop_25_plus,2021,346930.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Alibori
+,pop_25_plus,2021,327096.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Atacora
+,pop_25_plus,2021,500055.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Atlantique
+,pop_25_plus,2021,436554.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Borgou
+,pop_25_plus,2021,296656.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Collines
+,pop_25_plus,2021,300264.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Couffo
+,pop_25_plus,2021,218295.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Donga
+,pop_25_plus,2021,286406.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Littoral
+,pop_25_plus,2021,209560.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Mono
+,pop_25_plus,2021,429856.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Ouémé
+,pop_25_plus,2021,262576.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Plateau
+,pop_25_plus,2021,360476.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,Zou
+,infant_mortality_rate,1996,93.9,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,infant_mortality_rate,2001,89.1,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,infant_mortality_rate,2002,90.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,infant_mortality_rate,2006,67.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,infant_mortality_rate,2011,42.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,infant_mortality_rate,2013,68.1,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,infant_mortality_rate,2018,55.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,maternal_mortality_ratio,1996,498.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,maternal_mortality_ratio,2001,474.4,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,maternal_mortality_ratio,2002,474.4,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,maternal_mortality_ratio,2006,397.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,maternal_mortality_ratio,2011,,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,maternal_mortality_ratio,2013,335.5,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,maternal_mortality_ratio,2018,391.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,life_expectancy,1996,,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,life_expectancy,2001,,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,life_expectancy,2002,59.2,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,life_expectancy,2006,,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,life_expectancy,2011,,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,life_expectancy,2013,63.8,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,life_expectancy,2018,,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,fertility_rate,1996,6.0,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,fertility_rate,2001,5.6,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,fertility_rate,2002,5.5,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,fertility_rate,2006,5.7,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,fertility_rate,2011,4.9,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,fertility_rate,2013,4.8,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,fertility_rate,2018,5.7,Ministère de la Santé Bénin (Annuaire 2021),Benin,,,,,,,,,
+,nombre_de_pôles_de_loisirs_recensés,2015,27.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Bénin
+,nombre_de_pôles_de_loisirs_recensés,2017,361.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Bénin
+,nombre_de_pôles_de_loisirs_recensés,2015,0.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Alibori
+,nombre_de_pôles_de_loisirs_recensés,2017,13.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Alibori
+,nombre_de_pôles_de_loisirs_recensés,2015,2.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Atakora
+,nombre_de_pôles_de_loisirs_recensés,2017,30.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Atakora
+,nombre_de_pôles_de_loisirs_recensés,2015,6.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Atlantique
+,nombre_de_pôles_de_loisirs_recensés,2017,48.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Atlantique
+,nombre_de_pôles_de_loisirs_recensés,2015,4.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Borgou
+,nombre_de_pôles_de_loisirs_recensés,2017,21.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Borgou
+,nombre_de_pôles_de_loisirs_recensés,2015,0.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Collines
+,nombre_de_pôles_de_loisirs_recensés,2017,15.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Collines
+,nombre_de_pôles_de_loisirs_recensés,2015,0.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Couffo
+,nombre_de_pôles_de_loisirs_recensés,2017,24.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Couffo
+,nombre_de_pôles_de_loisirs_recensés,2015,0.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Donga
+,nombre_de_pôles_de_loisirs_recensés,2017,24.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Donga
+,nombre_de_pôles_de_loisirs_recensés,2015,11.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Littoral
+,nombre_de_pôles_de_loisirs_recensés,2017,19.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Littoral
+,nombre_de_pôles_de_loisirs_recensés,2015,1.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Mono
+,nombre_de_pôles_de_loisirs_recensés,2017,22.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Mono
+,nombre_de_pôles_de_loisirs_recensés,2015,2.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Ouémé
+,nombre_de_pôles_de_loisirs_recensés,2017,61.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Ouémé
+,nombre_de_pôles_de_loisirs_recensés,2015,0.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Plateau
+,nombre_de_pôles_de_loisirs_recensés,2017,32.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Plateau
+,nombre_de_pôles_de_loisirs_recensés,2015,1.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Zou
+,nombre_de_pôles_de_loisirs_recensés,2017,52.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Zou
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2016,67.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Bénin
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2017,68.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Bénin
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2016,6.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Alibori
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2017,6.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Alibori
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2016,9.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Atakora
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2017,9.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Atakora
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2016,7.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Atlantique
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2017,7.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Atlantique
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2016,8.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Borgou
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2017,8.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Borgou
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2016,5.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Collines
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2017,5.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Collines
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2016,4.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Couffo
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2017,4.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Couffo
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2016,4.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Donga
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2017,4.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Donga
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2016,2.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Littoral
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2017,2.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Littoral
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2016,4.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Mono
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2017,4.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Mono
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2016,8.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Ouémé
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2017,8.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Ouémé
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2016,4.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Plateau
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2017,4.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Plateau
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2016,6.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Zou
+,"nombre_de_stades_communaux,_départementaux_ou_internationaux",2017,7.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Zou
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2016,12.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Bénin
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2017,11.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Bénin
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2016,0.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Alibori
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2017,0.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Alibori
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2016,0.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Atakora
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2017,0.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Atakora
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2016,1.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Atlantique
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2017,1.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Atlantique
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2016,0.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Borgou
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2017,0.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Borgou
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2016,1.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Collines
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2017,1.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Collines
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2016,2.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Couffo
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2017,2.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Couffo
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2016,0.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Donga
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2017,0.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Donga
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2016,0.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Littoral
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2017,0.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Littoral
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2016,2.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Mono
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2017,2.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Mono
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2016,1.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Ouémé
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2017,1.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Ouémé
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2016,1.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Plateau
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2017,1.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Plateau
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2016,4.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Zou
+,"nombre_de_communes_n'abritant_ni_stade_communal,_départemental_ou_international",2017,3.0,Ministère des Sports du Bénin,,,,Unités,,,,,,Zou
